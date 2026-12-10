@@ -9,7 +9,7 @@
 ![Tech Stack](https://img.shields.io/badge/Tech-Node.js%20|%20Express%20|%20PostgreSQL%20|%20Jest-informational?style=flat-square)
 ![Tests](https://img.shields.io/badge/Tests-341%20passing-brightgreen?style=flat-square)
 ![Node](https://img.shields.io/badge/Node-%3E%3D22-brightgreen?style=flat-square)
-![Audit](https://img.shields.io/badge/npm%20audit-0%20vulnerabilities-brightgreen?style=flat-square)
+![Audit](https://img.shields.io/badge/npm%20audit-0%20high%2Fcritical-brightgreen?style=flat-square)
 
 ---
 
@@ -644,5 +644,5 @@ Mozilla Public License 2.0 (MPL-2.0) © 2025–2026 Song-Nexus Contributors – 
 **Zuletzt aktualisiert:** 15. August 2026 (gegen den Code auf `dev/v1.0` geprüft)  
 **Backend-Version:** 6.3.0 · **Frontend-Version:** 8.0.0  
 **Status:** 🟠 Pre-Launch — Code bereit für Soft-Launch, Deployment offen (Issue #6)  
-**Tests:** ✅ 341 grün · **npm audit:** ✅ 0 Vulnerabilities  
+**Tests:** ✅ 341 grün · **npm audit:** ✅ 0 high/critical (18 moderate offen, Stand 10.12.2026)  
 **Fahrplan:** siehe [LAUNCH-PLAN.md](./LAUNCH-PLAN.md)
