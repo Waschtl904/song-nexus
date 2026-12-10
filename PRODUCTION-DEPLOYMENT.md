@@ -12,7 +12,7 @@
 
 **Version:** 1.0.1  
 **Last Updated:** January 13, 2026  
-**Status:** ✅ Production Ready  
+**Status:** Pre-Launch – Anleitung vorhanden, noch kein Produktivbetrieb (siehe LAUNCH-PLAN.md)  
 **Documentation:** [README.md](./README.md) | [DATABASE.md](./DATABASE.md) | [MASTER-PROMPT-2026-AKTUELL.md](./MASTER-PROMPT-2026-AKTUELL.md)
 
 ---

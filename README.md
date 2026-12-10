@@ -5,9 +5,9 @@
 ![Status](https://img.shields.io/badge/Status-Pre--Launch-orange?style=flat-square)
 ![CI](https://github.com/Waschtl904/song-nexus/actions/workflows/ci.yml/badge.svg?branch=dev%2Fv1.0)
 ![Version](https://img.shields.io/badge/Version-6.3.0-blue?style=flat-square)
-![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+![License](https://img.shields.io/badge/License-MPL--2.0-green?style=flat-square)
 ![Tech Stack](https://img.shields.io/badge/Tech-Node.js%20|%20Express%20|%20PostgreSQL%20|%20Jest-informational?style=flat-square)
-![Tests](https://img.shields.io/badge/Tests-150%20passing-brightgreen?style=flat-square)
+![Tests](https://img.shields.io/badge/Tests-341%20passing-brightgreen?style=flat-square)
 ![Node](https://img.shields.io/badge/Node-%3E%3D22-brightgreen?style=flat-square)
 ![Audit](https://img.shields.io/badge/npm%20audit-0%20vulnerabilities-brightgreen?style=flat-square)
 
@@ -15,7 +15,7 @@
 
 ## ⚡ Aktueller Branch
 
-Der führende Branch ist **`dev/v1.0`**, nicht `main`. `main` ist veraltet (Issue #5).
+Entwickelt wird auf **`dev/v1.0`**. `main` wurde zuletzt am 10.12.2026 auf diesen Stand gebracht.
 
 ```powershell
 git pull origin dev/v1.0
@@ -39,7 +39,7 @@ Der lokale Arbeitspfad steht bewusst nicht mehr hier, sondern in `docs/SETUP-WIN
 - 📈 **Analytics** – Play history, user statistics, leaderboards
 - ⚡ **High Performance** – Webpack bundling, optimized API endpoints
 - 🔒 **Security First** – JWT tokens, CORS, Helmet, rate limiting, SSL/TLS
-- 🧪 **Getestet** – 67 Jest-Tests (Auth, Tracks, Payments), CI bei jedem Push
+- 🧪 **Getestet** – 341 Jest-Tests in 14 Suiten (Auth, Tracks, Payments u. a.), CI bei jedem Push
 - 🔌 **Soft-Launch-Modus** – Verkauf ist standardmäßig deaktiviert (`PAYMENTS_ENABLED`)
 - ⚖️ **Rechtsseiten** – Impressum und Datenschutz vorhanden; AGB und Widerruf fehlen noch (Issue #14)
 
@@ -224,7 +224,7 @@ https://localhost:3000/admin/
 - **Server:** HTTPS with mkcert (local SSL)
 - **Security:** Helmet, CORS, express-rate-limit, csrf-csrf, mongo-sanitize
 - **Uploads:** multer 2.x · **Mail:** nodemailer 9.x
-- **Testing:** Jest 29 + Supertest 7 (**150 Tests**, alle grün)
+- **Testing:** Jest 29 + Supertest 7 (**341 Tests**, alle grün)
 
 > **Warum Node >= 22 zwingend ist:** `nodemailer 9` zieht `@peculiar/x509` mit (`node >= 22`),
 > `webpack-dev-server 6` verlangt `>= 22.15.0`. Beide `package.json` haben ein `engines`-Feld.
@@ -289,7 +289,7 @@ SONG-NEXUS/
 │   ├── 📂 scripts/
 │   │   ├── seed-dev-admin.js               Admin-Konto für die Entwicklung anlegen
 │   │   └── dauer-pruefen.js                duration_seconds gegen die Dateien prüfen
-│   ├── 📂 __tests__/                       ✅ 150 Tests in 5 Suiten
+│   ├── 📂 __tests__/                       ✅ 13 von 14 Jest-Suiten (341 Tests gesamt)
 │   │   ├── auth.test.js                    Anmeldung, Registrierung, Token
 │   │   ├── tracks.test.js                  Trackliste + Zugriffsschutz auf Audiodateien
 │   │   ├── payments.test.js                Bestellung, Freischaltung, Preisautorität
@@ -560,7 +560,7 @@ git push origin main
 - Admin track management
 - Play history tracking
 - Database schema (10 tables, 22 indexes)
-- **Jest-Testsuite: 150 Tests, alle grün** (Auth, Tracks, Payments)
+- **Jest-Testsuite: 341 Tests, alle grün** (Auth, Tracks, Payments)
 - CI über GitHub Actions: Tests, `npm audit`, Frontend-Build, Secret-Scan
 - Secure Admin Hub with JWT login
 - Windows 11 Pro setup guide
@@ -629,7 +629,7 @@ Make sure `NODE_ENV=test` is set and your test DB exists. See `__tests__/setup.j
 
 ## 📄 License
 
-MIT License © 2025–2026 Song-Nexus Contributors – See `LICENSE` for details.
+Mozilla Public License 2.0 (MPL-2.0) © 2025–2026 Song-Nexus Contributors – See `LICENSE` for details.
 
 ---
 
@@ -644,5 +644,5 @@ MIT License © 2025–2026 Song-Nexus Contributors – See `LICENSE` for details
 **Zuletzt aktualisiert:** 15. August 2026 (gegen den Code auf `dev/v1.0` geprüft)  
 **Backend-Version:** 6.3.0 · **Frontend-Version:** 8.0.0  
 **Status:** 🟠 Pre-Launch — Code bereit für Soft-Launch, Deployment offen (Issue #6)  
-**Tests:** ✅ 67 grün · **npm audit:** ✅ 0 Vulnerabilities  
+**Tests:** ✅ 341 grün · **npm audit:** ✅ 0 Vulnerabilities  
 **Fahrplan:** siehe [LAUNCH-PLAN.md](./LAUNCH-PLAN.md)
